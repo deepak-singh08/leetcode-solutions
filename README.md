@@ -44,6 +44,7 @@ my leetcode solutions for coding problems
 | [0344-reverse-string](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 | [0541-reverse-string-ii](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 ## Dynamic Programming
@@ -69,6 +70,7 @@ my leetcode solutions for coding problems
 | [0066-plus-one](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/deepak-singh08/leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Recursion
@@ -222,4 +224,5 @@ my leetcode solutions for coding problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/deepak-singh08/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 <!---LeetCode Topics End-->
